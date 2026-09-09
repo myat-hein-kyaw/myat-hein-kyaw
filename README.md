@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Myat Hein Kyaw 👋
 
-<!--
-**myat-hein-kyaw/myat-hein-kyaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Big Data Technologies candidate based in London, with hands-on experience in PySpark, machine learning, AWS cloud architecture, data analysis and web development.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- PySpark
+- Apache Spark
+- Machine Learning
+- AWS
+- MySQL
+- PHP / Laravel
+- JavaScript / HTML / CSS
+
+## Featured Project
+
+### Bakery Demand Forecasting & Cloud Production Planning Framework
+
+PySpark and machine learning project using over 1 million observations, with a proposed AWS cloud architecture for scalable data processing and analytics.
+
+[View Project](https://github.com/myat-hein-kyaw/bakery-demand-forecasting)
