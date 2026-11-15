@@ -1,11 +1,18 @@
 # Hi, I'm Myat Hein Kyaw 👋
 
-MSc Big Data Technologies candidate based in London, with hands-on experience in PySpark, machine learning, AWS cloud architecture, data analysis and web development.
+MSc Big Data Technologies graduate with Distinction from the University of East London, based in London, UK.
+
+Skilled in Python, SQL, PySpark, Apache Spark and machine learning, with hands-on experience in large-scale data processing and predictive modelling.
+
+My MSc dissertation analysed over 1 million bakery observations using PySpark and Spark MLlib, achieving an RMSE of 40.49 with Gradient-Boosted Trees. I also designed a proposed AWS cloud analytics architecture.
+
+Actively seeking graduate and junior opportunities in Data Analytics, Data Engineering and Technology.
 
 ## Technical Skills
 
 - Python
 - PySpark
+- SQL
 - Apache Spark
 - Machine Learning
 - AWS
